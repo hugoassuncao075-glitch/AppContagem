@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4e79">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Contagem de Estoque</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topo">
+  <div class="marca"><img id="logo" alt="" hidden><div><div id="empresa"></div><div id="subtitulo"></div></div></div>
+  <div id="usuarioTopo"></div>
+</header>
+<main id="tela"></main>
+<div id="aviso" role="status"></div>
+<div id="modal" hidden><div class="caixa" id="modalCaixa"></div></div>
+<script src="config.js"></script>
+<script src="bases.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
